@@ -5,6 +5,14 @@
 
 #include "../src/prime.hpp"
 
-TEST_CASE( "#prime" ) {
-    REQUIRE( prime() == "You can delete this function and replace it with your own!" );
+TEST_CASE("Prime factors of numbers") {
+    vector<int> result;
+    result = get_prime_factors(12);
+    REQUIRE(result == vector<int>{2,2,3});
+
+    result = get_prime_factors(10);
+    REQUIRE(result == vector<int>{2,5});
+
+    result = get_prime_factors(7);
+    REQUIRE(result == vector<int>{7});
 }

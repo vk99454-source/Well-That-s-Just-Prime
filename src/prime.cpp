@@ -1,5 +1,18 @@
-#include <string>
+#include "prime.hpp"
+#include <vector>
+using namespace std;
 
-std::string prime() {
-   return "You can delete this function and replace it with your own!";
+vector<int> get_prime_factors(int number) {
+    vector<int> factors;
+    int divisor = 2;
+    while (number > 1) {
+        if (number % divisor == 0) {
+            factors.push_back(divisor);
+            number = number / divisor;
+        }
+        else {
+            divisor ++;
+        }
+    }
+    return factors;
 }

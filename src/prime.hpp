@@ -1,3 +1,4 @@
-#include <string>
+#include <vector>
+using namespace std;
 
-std::string prime();
+vector<int> get_prime_factors(int numnber);
